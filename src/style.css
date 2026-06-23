@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Kita bungkus konfigurasi font dan style global ke dalam @layer base milik Tailwind */
+@layer base {
+  body {
+    background-color: #faf8f5;
+    color: #1e1b18;
+    /* Langsung memanggil nama font 'Caveat' dari Google Fonts secara global */
+    font-family: "Caveat", cursive;
+    letter-spacing: 0.03em;
+  }
+
+  /* Mengubah semua teks judul/heading agar super tebal khas coretan spidol/doodle hitam tebal */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 900 !important;
+    color: #1e1b18;
+  }
+
+  /* Memperbesar sedikit ukuran paragraf agar tulisan tangan lebih gemuk, jelas, dan mudah dibaca */
+  p {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  /* Efek Smooth Scroll bawaan saat menu Navbar atau tombol jangkar diklik */
+  html {
+    scroll-behavior: smooth;
+  }
+}
